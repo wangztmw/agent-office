@@ -1,5 +1,7 @@
 # agent-office
 
+[![repo](https://img.shields.io/badge/github-wangztmw%2Fagent--office-181717)](https://github.com/wangztmw/agent-office)
+
 > 三个"会干活"的办公技能：**把 Excel 的核算逻辑学成技能**、**把 PPT 的视觉风格拍成模板**、**把文案的写作风格学成样本库**。
 > 输入换成数据 / 主题 / 文本，输出直接是能交差的工作簿、演示文稿、成稿。
 
@@ -148,4 +150,7 @@ examples/                  演示素材与产物
 - `compose` 默认把上游输出写成常量值；需要真联动时传 `options={"link_mode": "formula"}` 写成 `='Sheet'!B10` 跨表引用。
 - 写作技能的确定性引擎离线和在线都可用；设 `OPENAI_API_KEY` 后自动走 LLM 增强，失败静默回退。
 - PPT 文字自适应基于字符宽度估算（CJK=2 单位），极细长段落仍可能被截断——但会记 warning，不会静默溢出。
+- `demo` 会重新生成 `examples/` 下的工作簿 / 演示文稿，二进制产物因此每次跑都会在 `git status` 里显示改动（zip 内部时间戳不同，内容等价）。想保持工作区干净就别把 `examples/` 当成源码来审。
+- 技能 json 里的来源路径用 `core.util.rel_path()` 存成仓库内相对路径——仓库可移植，也不会泄露本机绝对路径；仓库外的样本仍记绝对路径。
+
 
