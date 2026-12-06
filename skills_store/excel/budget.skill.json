@@ -3,9 +3,9 @@
   "name": "budget",
   "version": 1,
   "source": {
-    "file": "/Users/Zhuanz1/Desktop/agent-office/examples/excel/budget.xlsx",
+    "file": "examples/excel/budget.xlsx",
     "sheet": "预算",
-    "learned_at": "2026-12-06T13:58:37"
+    "learned_at": "2026-12-06T17:04:34"
   },
   "inputs": [
     {
@@ -677,6 +677,6 @@
   "params": {},
   "names": {},
   "notes": "预算 模板（自动解析）",
-  "updated_at": "2026-12-06T13:58:37",
-  "created_at": "2026-12-06T13:58:37"
+  "updated_at": "2026-12-06T17:04:34",
+  "created_at": "2026-12-06T17:04:34"
 }

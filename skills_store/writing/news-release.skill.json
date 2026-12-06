@@ -6,13 +6,13 @@
   "n_samples": 1,
   "source": {
     "files": [
-      "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/news_01.md"
+      "examples/writing/samples/news_01.md"
     ],
-    "learned_at": "2026-12-06T13:58:37"
+    "learned_at": "2026-12-06T17:04:34"
   },
   "samples": [
     {
-      "file": "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/news_01.md",
+      "file": "examples/writing/samples/news_01.md",
       "chars": 459,
       "n_sentences": 14,
       "fingerprint": "新闻稿/第一人称/f=0.85/avg=68.3"
@@ -56,10 +56,10 @@
     "formality": 0.85,
     "energy": 0.188,
     "emotional_words": [
-      "长期",
       "一致",
+      "反复",
       "合规",
-      "反复"
+      "长期"
     ],
     "banned_words": [],
     "signature_phrases": [
@@ -109,6 +109,6 @@
     "本报讯（记者 林一）12 月 3 日，星澜科技在北京发布新一代数据协作平台「澜图 3.0」。该平台面向中大型企业，支持跨区域数据实时协同与权限分级管理，即日起对外开放试用。",
     "星澜科技首席产品官陈默表示，企业在数据协作上的主要成本，往往不在技术，而在口径不一致带来的反复沟通。「我们希望把口径这件事，变成系统里可以被管理、被审计的对象。」"
   ],
-  "updated_at": "2026-12-06T13:58:37",
-  "created_at": "2026-12-06T13:58:37"
+  "updated_at": "2026-12-06T17:04:34",
+  "created_at": "2026-12-06T17:04:34"
 }

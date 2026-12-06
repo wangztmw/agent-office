@@ -6,48 +6,48 @@
   "n_samples": 6,
   "source": {
     "files": [
-      "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/01_ai_service.md",
-      "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/02_data_governance.md",
-      "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/03_growth.md",
-      "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/04_org_efficiency.md",
-      "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/05_global_compliance.md",
-      "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/06_product_design.md"
+      "examples/writing/samples/01_ai_service.md",
+      "examples/writing/samples/02_data_governance.md",
+      "examples/writing/samples/03_growth.md",
+      "examples/writing/samples/04_org_efficiency.md",
+      "examples/writing/samples/05_global_compliance.md",
+      "examples/writing/samples/06_product_design.md"
     ],
-    "learned_at": "2026-12-06T13:58:37"
+    "learned_at": "2026-12-06T17:04:34"
   },
   "samples": [
     {
-      "file": "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/01_ai_service.md",
+      "file": "examples/writing/samples/01_ai_service.md",
       "chars": 690,
       "n_sentences": 24,
       "fingerprint": "公众号推文/第一人称/f=0.613/avg=55.2"
     },
     {
-      "file": "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/02_data_governance.md",
+      "file": "examples/writing/samples/02_data_governance.md",
       "chars": 626,
       "n_sentences": 24,
       "fingerprint": "公众号推文/第一人称/f=0.688/avg=50.4"
     },
     {
-      "file": "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/03_growth.md",
+      "file": "examples/writing/samples/03_growth.md",
       "chars": 675,
       "n_sentences": 20,
       "fingerprint": "公众号推文/第二人称/f=0.635/avg=64.0"
     },
     {
-      "file": "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/04_org_efficiency.md",
+      "file": "examples/writing/samples/04_org_efficiency.md",
       "chars": 600,
       "n_sentences": 22,
       "fingerprint": "公众号推文/第一人称/f=0.614/avg=52.4"
     },
     {
-      "file": "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/05_global_compliance.md",
+      "file": "examples/writing/samples/05_global_compliance.md",
       "chars": 673,
       "n_sentences": 20,
       "fingerprint": "公众号推文/第二人称/f=0.68/avg=63.9"
     },
     {
-      "file": "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/06_product_design.md",
+      "file": "examples/writing/samples/06_product_design.md",
       "chars": 582,
       "n_sentences": 18,
       "fingerprint": "公众号推文/第二人称/f=0.7/avg=61.1"
@@ -103,20 +103,20 @@
     "formality": 0.655,
     "energy": 0.138,
     "emotional_words": [
-      "放弃",
       "投诉",
-      "诚实",
-      "稳定",
-      "真正",
+      "放弃",
       "模糊",
-      "有效",
+      "真正",
+      "稳定",
+      "诚实",
       "主动",
+      "有效",
       "清晰",
       "增长",
       "复杂",
       "耐心",
-      "高效",
-      "信任"
+      "信任",
+      "反复"
     ],
     "banned_words": [],
     "signature_phrases": [
@@ -179,6 +179,6 @@
     "真正的成本不是做错的实验，而是做完却没人读结论的实验。所以每个实验开始之前，先写清楚「如果结果是这样，我们改什么」。",
     "一个可操作的做法，是给活动加一道前置条件：先写清楚它要验证哪个假设，验证不了就换成实验。"
   ],
-  "updated_at": "2026-12-06T13:58:37",
-  "created_at": "2026-12-06T13:58:37"
+  "updated_at": "2026-12-06T17:04:34",
+  "created_at": "2026-12-06T17:04:34"
 }

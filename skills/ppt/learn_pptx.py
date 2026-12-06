@@ -22,7 +22,8 @@ from pptx.enum.shapes import MSO_SHAPE, MSO_SHAPE_TYPE
 from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 
 from core.util import (char_len, color_distance, contrast_ratio, dedupe_colors,
-                       has_cjk, hex_to_rgb, is_dark, mix, readable_on, shift)
+                       has_cjk, hex_to_rgb, is_dark, mix, readable_on, rel_path,
+                       shift)
 from skills.ppt.layouts import ellipse, line_box, rect, rounded, text_box
 
 EMU = 914400.0
@@ -908,7 +909,7 @@ def learn_pptx(path, options=None):
         "table": _table_style(slides, palette),
         "footer": _footer_style(slides, fonts),
         "margins": margins,
-        "source": {"type": "pptx", "file": str(path), "slides": len(slides)},
+        "source": {"type": "pptx", "file": rel_path(path), "slides": len(slides)},
         "meta": {
             "roles": roles,
             "role_counts": {r: roles.count(r) for r in sorted(set(roles))},

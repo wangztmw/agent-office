@@ -14,6 +14,7 @@ from pathlib import Path
 from openpyxl import load_workbook
 from openpyxl.utils import get_column_letter
 
+from core.util import rel_path
 from .formula import deps_of, parse_refs
 from .xlval import norm_ref, numfmt_dtype, ref_to_rc, rc_to_ref, split_sheet_ref
 
@@ -520,7 +521,7 @@ def extract_spec(xlsx_path: str, name: str, sheet: str | None = None,
         "kind": "excel-calculation",
         "name": name,
         "version": 1,
-        "source": {"file": str(path), "sheet": sname,
+        "source": {"file": rel_path(path), "sheet": sname,
                    "learned_at": _dt.datetime.now().replace(microsecond=0).isoformat()},
         "inputs": inputs,
         "outputs": outputs,

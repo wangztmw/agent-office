@@ -8,7 +8,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from core.util import SkillStore, json_dump, now_iso, slug
+from core.util import SkillStore, json_dump, now_iso, rel_path, slug
 
 from . import analyze as A
 from . import generate as G
@@ -121,9 +121,9 @@ def learn(sample_paths, name: str, options: dict | None = None) -> dict:
         "version": 1,
         "doc_type": doc_type,
         "n_samples": len(texts),
-        "source": {"files": files, "learned_at": now_iso()},
+        "source": {"files": [rel_path(f) for f in files], "learned_at": now_iso()},
         "samples": [
-            {"file": f, "chars": p["chars"], "n_sentences": p["n_sentences"],
+            {"file": rel_path(f), "chars": p["chars"], "n_sentences": p["n_sentences"],
              "fingerprint": f"{p['doc_type']}/{p['tone']['person']}/f={p['tone']['formality']}/"
                             f"avg={p['sentence']['avg_units']}"}
             for f, p in zip(files, profiles)
@@ -159,7 +159,7 @@ def learn(sample_paths, name: str, options: dict | None = None) -> dict:
     store.save(KIND, name, spec)
     # 样本原文单独存（spec 里只放摘要，避免过大）
     json_dump(store.root / KIND / f"{slug(name)}.samples.json",
-              {"name": name, "texts": [{"file": f, "text": t} for f, t in zip(files, texts)]})
+              {"name": name, "texts": [{"file": rel_path(f), "text": t} for f, t in zip(files, texts)]})
     return spec
 
 
@@ -476,7 +476,7 @@ def demo(dir: str = "examples") -> dict:
     rep = [
         "# 写作技能 · 风格对照报告",
         "",
-        f"样本库：`{base / 'writing' / 'samples'}`（B2B 公众号 6 篇 / 小红书 3 篇 / 新闻通稿 1 篇）",
+        f"样本库：`{rel_path(base / 'writing' / 'samples')}`（B2B 公众号 6 篇 / 小红书 3 篇 / 新闻通稿 1 篇）",
         "",
         "## 一、两个技能的风格指纹对照",
         "",

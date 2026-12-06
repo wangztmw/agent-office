@@ -6,27 +6,27 @@
   "n_samples": 3,
   "source": {
     "files": [
-      "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/xhs_01.md",
-      "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/xhs_02.md",
-      "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/xhs_03.md"
+      "examples/writing/samples/xhs_01.md",
+      "examples/writing/samples/xhs_02.md",
+      "examples/writing/samples/xhs_03.md"
     ],
-    "learned_at": "2026-12-06T13:58:37"
+    "learned_at": "2026-12-06T17:04:34"
   },
   "samples": [
     {
-      "file": "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/xhs_01.md",
+      "file": "examples/writing/samples/xhs_01.md",
       "chars": 370,
       "n_sentences": 23,
       "fingerprint": "小红书笔记/第二人称/f=0.05/avg=34.3"
     },
     {
-      "file": "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/xhs_02.md",
+      "file": "examples/writing/samples/xhs_02.md",
       "chars": 360,
       "n_sentences": 20,
       "fingerprint": "小红书笔记/第二人称/f=0.05/avg=37.4"
     },
     {
-      "file": "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/xhs_03.md",
+      "file": "examples/writing/samples/xhs_03.md",
       "chars": 348,
       "n_sentences": 21,
       "fingerprint": "小红书笔记/第一人称/f=0.05/avg=34.8"
@@ -70,18 +70,18 @@
     "formality": 0.05,
     "energy": 0.589,
     "emotional_words": [
-      "浪费",
-      "血泪",
-      "翻车",
       "怀疑人生",
-      "顺手",
+      "浪费",
+      "翻车",
+      "血泪",
       "省力",
       "省心",
       "真正",
-      "松弛",
+      "顺手",
       "折磨",
-      "耐看",
-      "治愈"
+      "松弛",
+      "治愈",
+      "耐看"
     ],
     "banned_words": [],
     "signature_phrases": [
@@ -130,6 +130,6 @@
     "🥛 打奶泡：手动打奶器十块钱搞定，比机器好洗一万倍。别问，问就是懒",
     "🍜 吃的：早餐带面包和牛奶，晚餐一锅番茄牛腩面，比什么精致料理都香～"
   ],
-  "updated_at": "2026-12-06T13:58:37",
-  "created_at": "2026-12-06T13:58:37"
+  "updated_at": "2026-12-06T17:04:34",
+  "created_at": "2026-12-06T17:04:34"
 }

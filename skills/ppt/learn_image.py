@@ -8,7 +8,7 @@ import numpy as np
 from PIL import Image
 
 from core.util import (contrast_ratio, dedupe_colors, hex_to_rgb, is_dark, mix,
-                       readable_on, rgb_to_hex, shift)
+                       readable_on, rel_path, rgb_to_hex, shift)
 
 # 4 个版式原型的 inches 坐标（16:9 基准，画布尺寸不同时整体等比缩放）
 ARCHETYPES = {
@@ -493,7 +493,7 @@ def learn_image(path, options=None):
                   "row_fill": palette["surface"], "font_size": None},
         "footer": {"text": "© {year} {company}", "show_page_number": True},
         "margins": margins,
-        "source": {"type": "image", "file": str(path),
+        "source": {"type": "image", "file": rel_path(path),
                    "size_px": [W_px, H_px], "aspect": round(aspect, 4)},
         "meta": {
             "theme": "dark" if dark else "light",

@@ -248,7 +248,9 @@ def text_profile(text: str) -> dict:
     para_sent = [len(split_sentences(p)) for b in blocks for p in b["paras"]] or [1]
     hstyle, heads = _heading_style(blocks)
     person, person_cnt = _person(body)
-    emo_hits = [w for w, _ in Counter([w for w in T.EMO_ALL if w in body]).most_common(12)]
+    # sorted(): T.EMO_ALL is a set, so iteration order varies per process (PYTHONHASHSEED).
+    # Sorting first makes most_common()'s tie-breaking deterministic => reproducible skill json.
+    emo_hits = [w for w, _ in Counter(sorted(w for w in T.EMO_ALL if w in body)).most_common(12)]
 
     types = {t: 0.0 for t in DOC_TYPES}
     for b in blocks:

@@ -3,3 +3,5 @@ __pycache__/
 .DS_Store
 /tmp/
 .pytest_cache/
+bili_bv159/
+.venv/

@@ -14,6 +14,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
+def rel_path(path) -> str:
+    """Provenance paths inside skill json.
+
+    Stored repo-relative when the file lives under ROOT, so committed skill
+    files are portable and do not leak a workstation's absolute path.
+    Anything outside the repo keeps its absolute form (still useful provenance).
+    """
+    p = Path(path)
+    try:
+        return p.resolve().relative_to(ROOT).as_posix()
+    except (ValueError, OSError):
+        return str(p)
+
+
 # --------------------------------------------------------------------------- #
 # io
 # --------------------------------------------------------------------------- #

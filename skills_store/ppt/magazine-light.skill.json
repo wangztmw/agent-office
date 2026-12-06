@@ -493,7 +493,7 @@
   },
   "source": {
     "type": "image",
-    "file": "/Users/Zhuanz1/Desktop/agent-office/examples/ppt/source_light.png",
+    "file": "examples/ppt/source_light.png",
     "size_px": [
       1200,
       675
@@ -540,6 +540,6 @@
   },
   "title": "magazine-light",
   "version": 1,
-  "updated_at": "2026-12-06T13:58:37",
-  "created_at": "2026-12-06T13:58:37"
+  "updated_at": "2026-12-06T17:04:34",
+  "created_at": "2026-12-06T17:04:34"
 }
