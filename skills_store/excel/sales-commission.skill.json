@@ -1,0 +1,823 @@
+{
+  "kind": "excel-calculation",
+  "name": "sales-commission",
+  "version": 1,
+  "source": {
+    "file": "/Users/Zhuanz1/Desktop/agent-office/examples/excel/sales_commission.xlsx",
+    "sheet": "销售提成",
+    "learned_at": "2026-12-06T13:58:37"
+  },
+  "inputs": [
+    {
+      "key": "unit_price",
+      "label": "单价",
+      "cell": "B4",
+      "range": "B4:B7",
+      "dtype": "currency",
+      "default": [
+        120,
+        260,
+        88.5,
+        420
+      ],
+      "numfmt": "¥#,##0.00",
+      "required": true,
+      "members": [
+        {
+          "cell": "B4",
+          "key": "unit_price_1",
+          "index": 1,
+          "default": 120
+        },
+        {
+          "cell": "B5",
+          "key": "unit_price_2",
+          "index": 2,
+          "default": 260
+        },
+        {
+          "cell": "B6",
+          "key": "unit_price_3",
+          "index": 3,
+          "default": 88.5
+        },
+        {
+          "cell": "B7",
+          "key": "unit_price_4",
+          "index": 4,
+          "default": 420
+        }
+      ]
+    },
+    {
+      "key": "commission_rate",
+      "label": "提成比例",
+      "cell": "B9",
+      "dtype": "percent",
+      "default": 0.03,
+      "numfmt": "0.00%",
+      "required": true
+    },
+    {
+      "key": "quantity",
+      "label": "数量",
+      "cell": "C4",
+      "range": "C4:C7",
+      "dtype": "number",
+      "default": [
+        8,
+        5,
+        12,
+        3
+      ],
+      "numfmt": "0",
+      "required": true,
+      "members": [
+        {
+          "cell": "C4",
+          "key": "quantity_1",
+          "index": 1,
+          "default": 8
+        },
+        {
+          "cell": "C5",
+          "key": "quantity_2",
+          "index": 2,
+          "default": 5
+        },
+        {
+          "cell": "C6",
+          "key": "quantity_3",
+          "index": 3,
+          "default": 12
+        },
+        {
+          "cell": "C7",
+          "key": "quantity_4",
+          "index": 4,
+          "default": 3
+        }
+      ]
+    },
+    {
+      "key": "discount_rate",
+      "label": "折扣率",
+      "cell": "D4",
+      "range": "D4:D7",
+      "dtype": "percent",
+      "default": [
+        0.05,
+        0.1,
+        0,
+        0.08
+      ],
+      "numfmt": "0.00%",
+      "required": true,
+      "members": [
+        {
+          "cell": "D4",
+          "key": "discount_rate_1",
+          "index": 1,
+          "default": 0.05
+        },
+        {
+          "cell": "D5",
+          "key": "discount_rate_2",
+          "index": 2,
+          "default": 0.1
+        },
+        {
+          "cell": "D6",
+          "key": "discount_rate_3",
+          "index": 3,
+          "default": 0
+        },
+        {
+          "cell": "D7",
+          "key": "discount_rate_4",
+          "index": 4,
+          "default": 0.08
+        }
+      ]
+    },
+    {
+      "key": "tax_rate",
+      "label": "税率",
+      "cell": "E4",
+      "range": "E4:E7",
+      "dtype": "percent",
+      "default": [
+        0.13,
+        0.13,
+        0.13,
+        0.13
+      ],
+      "numfmt": "0.00%",
+      "required": true,
+      "members": [
+        {
+          "cell": "E4",
+          "key": "tax_rate_1",
+          "index": 1,
+          "default": 0.13
+        },
+        {
+          "cell": "E5",
+          "key": "tax_rate_2",
+          "index": 2,
+          "default": 0.13
+        },
+        {
+          "cell": "E6",
+          "key": "tax_rate_3",
+          "index": 3,
+          "default": 0.13
+        },
+        {
+          "cell": "E7",
+          "key": "tax_rate_4",
+          "index": 4,
+          "default": 0.13
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "key": "total_amount",
+      "label": "合计",
+      "cell": "F8",
+      "dtype": "currency",
+      "numfmt": "¥#,##0.00"
+    },
+    {
+      "key": "total",
+      "label": "合计",
+      "cell": "G8",
+      "dtype": "currency",
+      "numfmt": "¥#,##0.00"
+    },
+    {
+      "key": "commission",
+      "label": "提成额",
+      "cell": "G9",
+      "dtype": "currency",
+      "numfmt": "¥#,##0.00"
+    }
+  ],
+  "cells": [
+    {
+      "ref": "A1",
+      "role": "header",
+      "value": "销售提成核算表（模板）",
+      "style": {
+        "bold": true,
+        "size": 16.0,
+        "color": "#1F3864",
+        "fill": "#DCE6F1",
+        "align": "center",
+        "valign": "center"
+      }
+    },
+    {
+      "ref": "A2",
+      "role": "header",
+      "value": "月份：2024-06    编制：财务部",
+      "style": {
+        "italic": true,
+        "size": 10.0,
+        "color": "#595959",
+        "align": "left"
+      }
+    },
+    {
+      "ref": "A3",
+      "role": "header",
+      "value": "产品",
+      "style": {
+        "bold": true,
+        "color": "#FFFFFF",
+        "fill": "#4472C4",
+        "align": "center",
+        "valign": "center",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "B3",
+      "role": "header",
+      "value": "单价",
+      "style": {
+        "bold": true,
+        "color": "#FFFFFF",
+        "fill": "#4472C4",
+        "align": "center",
+        "valign": "center",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "C3",
+      "role": "header",
+      "value": "数量",
+      "style": {
+        "bold": true,
+        "color": "#FFFFFF",
+        "fill": "#4472C4",
+        "align": "center",
+        "valign": "center",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "D3",
+      "role": "header",
+      "value": "折扣率",
+      "style": {
+        "bold": true,
+        "color": "#FFFFFF",
+        "fill": "#4472C4",
+        "align": "center",
+        "valign": "center",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "E3",
+      "role": "header",
+      "value": "税率",
+      "style": {
+        "bold": true,
+        "color": "#FFFFFF",
+        "fill": "#4472C4",
+        "align": "center",
+        "valign": "center",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "F3",
+      "role": "header",
+      "value": "金额",
+      "style": {
+        "bold": true,
+        "color": "#FFFFFF",
+        "fill": "#4472C4",
+        "align": "center",
+        "valign": "center",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "G3",
+      "role": "header",
+      "value": "税后合计",
+      "style": {
+        "bold": true,
+        "color": "#FFFFFF",
+        "fill": "#4472C4",
+        "align": "center",
+        "valign": "center",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "A4",
+      "role": "label",
+      "value": "A 型电源适配器",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "B4",
+      "role": "input",
+      "value": 120,
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "C4",
+      "role": "input",
+      "value": 8,
+      "numfmt": "0",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "D4",
+      "role": "input",
+      "value": 0.05,
+      "numfmt": "0.00%",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "E4",
+      "role": "input",
+      "value": 0.13,
+      "numfmt": "0.00%",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "F4",
+      "role": "formula",
+      "formula": "=ROUND(B4*C4*(1-D4),2)",
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "G4",
+      "role": "formula",
+      "formula": "=ROUND(F4*(1+E4),2)",
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "A5",
+      "role": "label",
+      "value": "B 型控制模块",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "B5",
+      "role": "input",
+      "value": 260,
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "C5",
+      "role": "input",
+      "value": 5,
+      "numfmt": "0",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "D5",
+      "role": "input",
+      "value": 0.1,
+      "numfmt": "0.00%",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "E5",
+      "role": "input",
+      "value": 0.13,
+      "numfmt": "0.00%",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "F5",
+      "role": "formula",
+      "formula": "=ROUND(B5*C5*(1-D5),2)",
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "G5",
+      "role": "formula",
+      "formula": "=ROUND(F5*(1+E5),2)",
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "A6",
+      "role": "label",
+      "value": "C 型传感器",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "B6",
+      "role": "input",
+      "value": 88.5,
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "C6",
+      "role": "input",
+      "value": 12,
+      "numfmt": "0",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "D6",
+      "role": "input",
+      "value": 0,
+      "numfmt": "0.00%",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "E6",
+      "role": "input",
+      "value": 0.13,
+      "numfmt": "0.00%",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "F6",
+      "role": "formula",
+      "formula": "=ROUND(B6*C6*(1-D6),2)",
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "G6",
+      "role": "formula",
+      "formula": "=ROUND(F6*(1+E6),2)",
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "A7",
+      "role": "label",
+      "value": "D 型机箱",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "B7",
+      "role": "input",
+      "value": 420,
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "C7",
+      "role": "input",
+      "value": 3,
+      "numfmt": "0",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "D7",
+      "role": "input",
+      "value": 0.08,
+      "numfmt": "0.00%",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "E7",
+      "role": "input",
+      "value": 0.13,
+      "numfmt": "0.00%",
+      "style": {
+        "fill": "#FFF2CC",
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "F7",
+      "role": "formula",
+      "formula": "=ROUND(B7*C7*(1-D7),2)",
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "G7",
+      "role": "formula",
+      "formula": "=ROUND(F7*(1+E7),2)",
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "align": "right",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "A8",
+      "role": "label",
+      "value": "合计",
+      "style": {
+        "bold": true,
+        "fill": "#E2EFDA",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "F8",
+      "role": "output",
+      "formula": "=SUM(F4:F7)",
+      "output": "total_amount",
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "bold": true,
+        "fill": "#E2EFDA",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "G8",
+      "role": "output",
+      "formula": "=SUM(G4:G7)",
+      "output": "total",
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "bold": true,
+        "fill": "#E2EFDA",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "A9",
+      "role": "label",
+      "value": "提成比例"
+    },
+    {
+      "ref": "B9",
+      "role": "input",
+      "value": 0.03,
+      "numfmt": "0.00%",
+      "style": {
+        "fill": "#FFF2CC"
+      }
+    },
+    {
+      "ref": "F9",
+      "role": "label",
+      "value": "提成额"
+    },
+    {
+      "ref": "G9",
+      "role": "output",
+      "formula": "=IF(G8>5000,ROUND(G8*B9,2),0)",
+      "output": "commission",
+      "numfmt": "¥#,##0.00",
+      "style": {
+        "bold": true
+      }
+    }
+  ],
+  "formulas": [
+    {
+      "ref": "F4",
+      "formula": "=ROUND(B4*C4*(1-D4),2)",
+      "deps": [
+        "B4",
+        "C4",
+        "D4"
+      ],
+      "output": null
+    },
+    {
+      "ref": "G4",
+      "formula": "=ROUND(F4*(1+E4),2)",
+      "deps": [
+        "F4",
+        "E4"
+      ],
+      "output": null
+    },
+    {
+      "ref": "F5",
+      "formula": "=ROUND(B5*C5*(1-D5),2)",
+      "deps": [
+        "B5",
+        "C5",
+        "D5"
+      ],
+      "output": null
+    },
+    {
+      "ref": "G5",
+      "formula": "=ROUND(F5*(1+E5),2)",
+      "deps": [
+        "F5",
+        "E5"
+      ],
+      "output": null
+    },
+    {
+      "ref": "F6",
+      "formula": "=ROUND(B6*C6*(1-D6),2)",
+      "deps": [
+        "B6",
+        "C6",
+        "D6"
+      ],
+      "output": null
+    },
+    {
+      "ref": "G6",
+      "formula": "=ROUND(F6*(1+E6),2)",
+      "deps": [
+        "F6",
+        "E6"
+      ],
+      "output": null
+    },
+    {
+      "ref": "F7",
+      "formula": "=ROUND(B7*C7*(1-D7),2)",
+      "deps": [
+        "B7",
+        "C7",
+        "D7"
+      ],
+      "output": null
+    },
+    {
+      "ref": "G7",
+      "formula": "=ROUND(F7*(1+E7),2)",
+      "deps": [
+        "F7",
+        "E7"
+      ],
+      "output": null
+    },
+    {
+      "ref": "F8",
+      "formula": "=SUM(F4:F7)",
+      "deps": [
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "output": "total_amount"
+    },
+    {
+      "ref": "G8",
+      "formula": "=SUM(G4:G7)",
+      "deps": [
+        "G4",
+        "G5",
+        "G6",
+        "G7"
+      ],
+      "output": "total"
+    },
+    {
+      "ref": "G9",
+      "formula": "=IF(G8>5000,ROUND(G8*B9,2),0)",
+      "deps": [
+        "G8",
+        "B9"
+      ],
+      "output": "commission"
+    }
+  ],
+  "layout": {
+    "rows": 9,
+    "cols": 7,
+    "merges": [
+      "A2:G2",
+      "A1:G1"
+    ],
+    "col_widths": {
+      "A": 22.0,
+      "B": 14.0,
+      "C": 10.0,
+      "D": 11.0,
+      "E": 10.0,
+      "F": 14.0,
+      "G": 15.0
+    },
+    "row_heights": {
+      "1": 30.0
+    },
+    "freeze": "A4",
+    "header_row": 3,
+    "band": {
+      "first_row": 4,
+      "last_row": 7
+    }
+  },
+  "params": {
+    "commission_rate": {
+      "value": 0.03,
+      "label": "提成比例",
+      "numfmt": "0.00%",
+      "cell": "B9"
+    }
+  },
+  "names": {},
+  "notes": "销售提成 模板（自动解析）",
+  "updated_at": "2026-12-06T13:58:37",
+  "created_at": "2026-12-06T13:58:37"
+}

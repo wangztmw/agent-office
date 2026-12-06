@@ -1,0 +1,545 @@
+{
+  "kind": "ppt-style",
+  "name": "magazine-light",
+  "canvas": {
+    "width_in": 13.333,
+    "height_in": 7.5
+  },
+  "palette": {
+    "bg": "#F6F1E7",
+    "surface": "#807B73",
+    "fg": "#14213D",
+    "muted": "#585F70",
+    "accent": "#E56E51",
+    "accent2": "#ED9A85"
+  },
+  "fonts": {
+    "title": {
+      "family": "PingFang SC",
+      "size": 54.0,
+      "bold": true,
+      "color": "#14213D"
+    },
+    "subtitle": {
+      "family": "PingFang SC",
+      "size": 24.3,
+      "bold": false,
+      "color": "#585F70"
+    },
+    "body": {
+      "family": "PingFang SC",
+      "size": 19.4,
+      "bold": false,
+      "color": "#14213D"
+    },
+    "caption": {
+      "family": "PingFang SC",
+      "size": 13.0,
+      "bold": false,
+      "color": "#585F70"
+    }
+  },
+  "layouts": [
+    {
+      "role": "cover",
+      "boxes": [
+        {
+          "kind": "rect",
+          "x": 6.933,
+          "y": 0,
+          "w": 6.4,
+          "h": 7.5,
+          "fill": "#807B73"
+        },
+        {
+          "kind": "rect",
+          "x": 6.933,
+          "y": 4.5,
+          "w": 6.4,
+          "h": 3.0,
+          "fill": "#96786C"
+        },
+        {
+          "kind": "ellipse",
+          "x": 8.0,
+          "y": 0.9,
+          "w": 2.6,
+          "h": 2.6,
+          "fill": "#A87665"
+        },
+        {
+          "kind": "rect",
+          "x": 8.0,
+          "y": 3.9,
+          "w": 2.9,
+          "h": 0.55,
+          "fill": "#E56E51"
+        },
+        {
+          "kind": "text",
+          "slot": "title",
+          "x": 0.8,
+          "y": 2.2,
+          "w": 6.6,
+          "h": 1.7,
+          "font": "title",
+          "align": "left",
+          "anchor": "mid",
+          "max_lines": 2
+        },
+        {
+          "kind": "text",
+          "slot": "subtitle",
+          "x": 0.8,
+          "y": 4.0,
+          "w": 5.8,
+          "h": 0.8,
+          "font": "subtitle",
+          "align": "left",
+          "anchor": "top",
+          "max_lines": 2
+        },
+        {
+          "kind": "text",
+          "slot": "source",
+          "x": 0.8,
+          "y": 6.45,
+          "w": 6.0,
+          "h": 0.4,
+          "font": "caption",
+          "align": "left",
+          "anchor": "top",
+          "max_lines": 1
+        },
+        {
+          "kind": "rect",
+          "x": 1.467,
+          "y": 7.47,
+          "w": 10.399,
+          "h": 0.03,
+          "fill": "#E56E51"
+        }
+      ],
+      "origin": "archetype:split"
+    },
+    {
+      "role": "section",
+      "boxes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 13.333,
+          "h": 7.5,
+          "fill": "#F6F1E7"
+        },
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 4.533,
+          "h": 7.5,
+          "fill": "#807B73"
+        },
+        {
+          "kind": "rect",
+          "x": 1.467,
+          "y": 2.587,
+          "w": 1.0,
+          "h": 0.08,
+          "fill": "#E56E51"
+        },
+        {
+          "kind": "text",
+          "slot": "title",
+          "x": 1.467,
+          "y": 2.925,
+          "w": 9.359,
+          "h": 1.65,
+          "font": "title",
+          "align": "left",
+          "anchor": "top",
+          "max_lines": 2
+        },
+        {
+          "kind": "text",
+          "slot": "subtitle",
+          "x": 1.467,
+          "y": 4.725,
+          "w": 7.799,
+          "h": 0.75,
+          "font": "subtitle",
+          "align": "left",
+          "anchor": "top",
+          "max_lines": 2
+        },
+        {
+          "kind": "text",
+          "slot": "page_no",
+          "x": 10.666,
+          "y": 6.98,
+          "w": 1.2,
+          "h": 0.34,
+          "font": "caption",
+          "align": "right",
+          "anchor": "top",
+          "max_lines": 1
+        }
+      ],
+      "origin": "archetype:split"
+    },
+    {
+      "role": "content",
+      "boxes": [
+        {
+          "kind": "text",
+          "slot": "title",
+          "x": 1.467,
+          "y": 0.45,
+          "w": 10.399,
+          "h": 0.95,
+          "font": "title",
+          "align": "left",
+          "anchor": "top",
+          "max_lines": 2
+        },
+        {
+          "kind": "text",
+          "slot": "subtitle",
+          "x": 1.467,
+          "y": 1.22,
+          "w": 8.527,
+          "h": 0.42,
+          "font": "subtitle",
+          "align": "left",
+          "anchor": "top",
+          "max_lines": 1
+        },
+        {
+          "kind": "rect",
+          "x": 1.467,
+          "y": 1.68,
+          "w": 1.0,
+          "h": 0.065,
+          "fill": "#E56E51"
+        },
+        {
+          "kind": "rect",
+          "x": 8.466,
+          "y": 2.0,
+          "w": 3.4,
+          "h": 3.9,
+          "fill": "#807B73"
+        },
+        {
+          "kind": "rect",
+          "x": 8.466,
+          "y": 2.0,
+          "w": 0.12,
+          "h": 3.9,
+          "fill": "#E56E51"
+        },
+        {
+          "kind": "text",
+          "slot": "bullets",
+          "x": 1.467,
+          "y": 2.0,
+          "w": 6.499,
+          "h": 4.5,
+          "font": "body",
+          "align": "left",
+          "anchor": "top"
+        },
+        {
+          "kind": "line",
+          "x1": 1.467,
+          "y1": 6.78,
+          "x2": 11.866,
+          "y2": 6.78,
+          "color": "#D2D0CC",
+          "width": 0.75
+        },
+        {
+          "kind": "text",
+          "slot": "footer",
+          "x": 1.467,
+          "y": 6.9,
+          "w": 8.999,
+          "h": 0.34,
+          "font": "caption",
+          "align": "left",
+          "anchor": "top",
+          "max_lines": 1
+        },
+        {
+          "kind": "text",
+          "slot": "page_no",
+          "x": 10.666,
+          "y": 6.9,
+          "w": 1.2,
+          "h": 0.34,
+          "font": "caption",
+          "align": "right",
+          "anchor": "top",
+          "max_lines": 1
+        }
+      ],
+      "origin": "archetype:split"
+    },
+    {
+      "role": "data",
+      "boxes": [
+        {
+          "kind": "text",
+          "slot": "title",
+          "x": 1.467,
+          "y": 0.45,
+          "w": 10.399,
+          "h": 0.95,
+          "font": "title",
+          "align": "left",
+          "anchor": "top",
+          "max_lines": 2
+        },
+        {
+          "kind": "rect",
+          "x": 1.467,
+          "y": 1.52,
+          "w": 1.0,
+          "h": 0.065,
+          "fill": "#E56E51"
+        },
+        {
+          "kind": "rect",
+          "x": 1.467,
+          "y": 1.85,
+          "w": 10.399,
+          "h": 0.5,
+          "fill": "#807B73"
+        },
+        {
+          "kind": "text",
+          "slot": "table",
+          "x": 1.467,
+          "y": 1.85,
+          "w": 10.399,
+          "h": 4.4,
+          "font": "body",
+          "align": "left",
+          "anchor": "top"
+        },
+        {
+          "kind": "line",
+          "x1": 1.467,
+          "y1": 6.78,
+          "x2": 11.866,
+          "y2": 6.78,
+          "color": "#D2D0CC",
+          "width": 0.75
+        },
+        {
+          "kind": "text",
+          "slot": "page_no",
+          "x": 10.666,
+          "y": 6.9,
+          "w": 1.2,
+          "h": 0.34,
+          "font": "caption",
+          "align": "right",
+          "anchor": "top",
+          "max_lines": 1
+        }
+      ],
+      "origin": "archetype:split"
+    },
+    {
+      "role": "quote",
+      "boxes": [
+        {
+          "kind": "rect",
+          "x": 1.467,
+          "y": 1.65,
+          "w": 0.08,
+          "h": 3.45,
+          "fill": "#E56E51"
+        },
+        {
+          "kind": "text",
+          "slot": "quote",
+          "x": 1.887,
+          "y": 1.5,
+          "w": 9.799,
+          "h": 3.45,
+          "font": "title",
+          "align": "left",
+          "anchor": "mid",
+          "max_lines": 4,
+          "italic": true
+        },
+        {
+          "kind": "text",
+          "slot": "source",
+          "x": 1.887,
+          "y": 5.4,
+          "w": 6.239,
+          "h": 0.42,
+          "font": "caption",
+          "align": "left",
+          "anchor": "top",
+          "max_lines": 1
+        },
+        {
+          "kind": "text",
+          "slot": "page_no",
+          "x": 10.666,
+          "y": 6.98,
+          "w": 1.2,
+          "h": 0.34,
+          "font": "caption",
+          "align": "right",
+          "anchor": "top",
+          "max_lines": 1
+        }
+      ],
+      "origin": "archetype:split"
+    },
+    {
+      "role": "end",
+      "boxes": [
+        {
+          "kind": "ellipse",
+          "x": -1.6,
+          "y": 5.3,
+          "w": 3.6,
+          "h": 3.6,
+          "fill": "#F4E1D5"
+        },
+        {
+          "kind": "rect",
+          "x": 6.117,
+          "y": 2.475,
+          "w": 1.1,
+          "h": 0.08,
+          "fill": "#E56E51"
+        },
+        {
+          "kind": "text",
+          "slot": "title",
+          "x": 2.0,
+          "y": 2.85,
+          "w": 9.333,
+          "h": 1.5,
+          "font": "title",
+          "align": "center",
+          "anchor": "top",
+          "max_lines": 1
+        },
+        {
+          "kind": "text",
+          "slot": "subtitle",
+          "x": 2.0,
+          "y": 4.5,
+          "w": 9.333,
+          "h": 0.75,
+          "font": "subtitle",
+          "align": "center",
+          "anchor": "top",
+          "max_lines": 2
+        },
+        {
+          "kind": "text",
+          "slot": "page_no",
+          "x": 10.666,
+          "y": 6.98,
+          "w": 1.2,
+          "h": 0.34,
+          "font": "caption",
+          "align": "right",
+          "anchor": "top",
+          "max_lines": 1
+        }
+      ],
+      "origin": "archetype:split"
+    }
+  ],
+  "decor": {
+    "style": "band",
+    "ops": [
+      "archetype:split"
+    ],
+    "archetype": "split",
+    "archetype_desc": "左文右图 / 左侧标题 + 右侧色块",
+    "has_sidebar": true
+  },
+  "bullet": {
+    "char": "•",
+    "indent_in": 0.28,
+    "space_after_pt": 8
+  },
+  "table": {
+    "header_fill": "#E56E51",
+    "header_fg": "#F6F1E7",
+    "border": "#C4C3C2",
+    "row_fill": "#807B73",
+    "font_size": null
+  },
+  "footer": {
+    "text": "© {year} {company}",
+    "show_page_number": true
+  },
+  "margins": {
+    "left": 1.467,
+    "right": 1.467
+  },
+  "source": {
+    "type": "image",
+    "file": "/Users/Zhuanz1/Desktop/agent-office/examples/ppt/source_light.png",
+    "size_px": [
+      1200,
+      675
+    ],
+    "aspect": 1.7778
+  },
+  "meta": {
+    "theme": "light",
+    "archetype": "split",
+    "title_band": [
+      0.299,
+      1.0
+    ],
+    "left_margin_ratio": 0.075,
+    "palette_share": [
+      {
+        "hex": "#F6F1E7",
+        "share": 0.5671,
+        "sat": 0.061
+      },
+      {
+        "hex": "#14213D",
+        "share": 0.2288,
+        "sat": 0.672
+      },
+      {
+        "hex": "#1E3057",
+        "share": 0.1772,
+        "sat": 0.655
+      },
+      {
+        "hex": "#E56E51",
+        "share": 0.014,
+        "sat": 0.646
+      },
+      {
+        "hex": "#807B73",
+        "share": 0.0129,
+        "sat": 0.102
+      }
+    ],
+    "k": 6,
+    "learn_notes": []
+  },
+  "title": "magazine-light",
+  "version": 1,
+  "updated_at": "2026-12-06T13:58:37",
+  "created_at": "2026-12-06T13:58:37"
+}

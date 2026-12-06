@@ -1,0 +1,875 @@
+{
+  "kind": "ppt-style",
+  "name": "dark-green",
+  "canvas": {
+    "width_in": 13.333,
+    "height_in": 7.5
+  },
+  "palette": {
+    "bg": "#0B1020",
+    "surface": "#11281F",
+    "fg": "#FFFFFF",
+    "muted": "#9AA4B2",
+    "accent": "#3DDC97",
+    "accent2": "#6B7688"
+  },
+  "fonts": {
+    "title": {
+      "family": "PingFang SC",
+      "size": 54.0,
+      "bold": true,
+      "color": "#FFFFFF"
+    },
+    "subtitle": {
+      "family": "PingFang SC",
+      "size": 38.0,
+      "bold": true,
+      "color": "#3DDC97"
+    },
+    "body": {
+      "family": "PingFang SC",
+      "size": 14.0,
+      "bold": false,
+      "color": "#9AA4B2"
+    },
+    "caption": {
+      "family": "PingFang SC",
+      "size": 11.0,
+      "bold": false,
+      "color": "#9AA4B2"
+    }
+  },
+  "layouts": [
+    {
+      "role": "cover",
+      "boxes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 13.333,
+          "h": 7.5,
+          "fill": "#0B1020",
+          "slot": "bg"
+        },
+        {
+          "kind": "ellipse",
+          "x": 9.3,
+          "y": -1.6,
+          "w": 5.2,
+          "h": 5.2,
+          "fill": "#11281F"
+        },
+        {
+          "kind": "text",
+          "slot": "title",
+          "x": 0.72,
+          "y": 2.35,
+          "w": 8.6,
+          "h": 1.85,
+          "font": "title",
+          "align": "left",
+          "anchor": "top"
+        },
+        {
+          "kind": "text",
+          "slot": "subtitle",
+          "x": 0.75,
+          "y": 4.55,
+          "w": 7.4,
+          "h": 0.85,
+          "font": "body",
+          "align": "left",
+          "anchor": "top"
+        },
+        {
+          "kind": "text",
+          "slot": "source",
+          "x": 0.75,
+          "y": 6.35,
+          "w": 6.0,
+          "h": 0.35,
+          "font": "caption",
+          "align": "left",
+          "anchor": "top"
+        },
+        {
+          "kind": "rect",
+          "x": 0.75,
+          "y": 7.15,
+          "w": 11.8,
+          "h": 0.02,
+          "fill": "#232C42"
+        },
+        {
+          "kind": "rect",
+          "x": 0.75,
+          "y": 2.05,
+          "w": 1.45,
+          "h": 0.1,
+          "fill": "#3DDC97"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 1.5,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 3.0,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 4.5,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 6.0,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 1.667,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 3.333,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 5.0,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 6.666,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 8.333,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 10.0,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 11.666,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        }
+      ],
+      "origin": "clone:source_dark.pptx#0",
+      "source_slide": 0,
+      "source_max_size": 54.0,
+      "source_shapes": 18
+    },
+    {
+      "role": "section",
+      "boxes": [
+        {
+          "kind": "rect",
+          "x": 1.333,
+          "y": 2.812,
+          "w": 0.9,
+          "h": 0.075,
+          "fill": "#3DDC97"
+        },
+        {
+          "kind": "text",
+          "slot": "title",
+          "x": 1.333,
+          "y": 3.15,
+          "w": 10.666,
+          "h": 1.5,
+          "font": "title",
+          "align": "left",
+          "anchor": "top",
+          "max_lines": 2
+        },
+        {
+          "kind": "text",
+          "slot": "subtitle",
+          "x": 1.333,
+          "y": 4.65,
+          "w": 8.8,
+          "h": 0.75,
+          "font": "subtitle",
+          "align": "left",
+          "anchor": "top",
+          "max_lines": 2
+        },
+        {
+          "kind": "text",
+          "slot": "page_no",
+          "x": 11.413,
+          "y": 6.98,
+          "w": 1.2,
+          "h": 0.34,
+          "font": "caption",
+          "align": "right",
+          "anchor": "top",
+          "max_lines": 1
+        }
+      ],
+      "origin": "default"
+    },
+    {
+      "role": "content",
+      "boxes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 13.333,
+          "h": 7.5,
+          "fill": "#0B1020",
+          "slot": "bg"
+        },
+        {
+          "kind": "text",
+          "slot": "title",
+          "x": 0.75,
+          "y": 0.52,
+          "w": 11.8,
+          "h": 0.9,
+          "font": "subtitle",
+          "align": "left",
+          "anchor": "top"
+        },
+        {
+          "kind": "text",
+          "slot": "body",
+          "x": 1.45,
+          "y": 2.41,
+          "w": 9.6,
+          "h": 0.4,
+          "font": "body",
+          "align": "left",
+          "anchor": "top"
+        },
+        {
+          "kind": "text",
+          "slot": "subtitle",
+          "x": 1.45,
+          "y": 2.02,
+          "w": 7.4,
+          "h": 0.42,
+          "font": "body",
+          "align": "left",
+          "anchor": "top"
+        },
+        {
+          "kind": "text",
+          "slot": "footer",
+          "x": 0.75,
+          "y": 6.98,
+          "w": 8.0,
+          "h": 0.34,
+          "font": "caption",
+          "align": "left",
+          "anchor": "top"
+        },
+        {
+          "kind": "text",
+          "slot": "page_no",
+          "x": 11.5,
+          "y": 6.98,
+          "w": 1.2,
+          "h": 0.34,
+          "font": "caption",
+          "align": "right",
+          "anchor": "top"
+        },
+        {
+          "kind": "rect",
+          "x": 0.75,
+          "y": 6.85,
+          "w": 11.8,
+          "h": 0.02,
+          "fill": "#232C42"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 1.5,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 3.0,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 4.5,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 6.0,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.75,
+          "y": 1.52,
+          "w": 1.0,
+          "h": 0.065,
+          "fill": "#3DDC97"
+        },
+        {
+          "kind": "rect",
+          "x": 1.667,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 3.333,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 5.0,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 6.666,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 8.333,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 10.0,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 11.666,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        }
+      ],
+      "origin": "clone:source_dark.pptx#2",
+      "source_slide": 2,
+      "source_max_size": 34.0,
+      "source_shapes": 29
+    },
+    {
+      "role": "data",
+      "boxes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 13.333,
+          "h": 7.5,
+          "fill": "#0B1020",
+          "slot": "bg"
+        },
+        {
+          "kind": "text",
+          "slot": "table",
+          "x": 0.75,
+          "y": 2.15,
+          "w": 11.8,
+          "h": 3.0,
+          "font": "body",
+          "align": "left",
+          "anchor": "top"
+        },
+        {
+          "kind": "text",
+          "slot": "title",
+          "x": 0.75,
+          "y": 0.52,
+          "w": 11.8,
+          "h": 0.9,
+          "font": "subtitle",
+          "align": "left",
+          "anchor": "top"
+        },
+        {
+          "kind": "text",
+          "slot": "page_no",
+          "x": 11.5,
+          "y": 6.98,
+          "w": 1.2,
+          "h": 0.34,
+          "font": "caption",
+          "align": "right",
+          "anchor": "top"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 1.5,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 3.0,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 4.5,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 6.0,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.75,
+          "y": 1.52,
+          "w": 1.0,
+          "h": 0.065,
+          "fill": "#3DDC97"
+        },
+        {
+          "kind": "rect",
+          "x": 1.667,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 3.333,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 5.0,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 6.666,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 8.333,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 10.0,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 11.666,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        }
+      ],
+      "origin": "clone:source_dark.pptx#4",
+      "source_slide": 4,
+      "source_max_size": 34.0,
+      "source_shapes": 16
+    },
+    {
+      "role": "quote",
+      "boxes": [
+        {
+          "kind": "rect",
+          "x": 1.133,
+          "y": 2.025,
+          "w": 0.07,
+          "h": 3.0,
+          "fill": "#3DDC97"
+        },
+        {
+          "kind": "text",
+          "slot": "quote",
+          "x": 1.867,
+          "y": 1.95,
+          "w": 9.866,
+          "h": 3.3,
+          "font": "title",
+          "align": "left",
+          "anchor": "mid",
+          "max_lines": 4,
+          "italic": true
+        },
+        {
+          "kind": "text",
+          "slot": "source",
+          "x": 1.867,
+          "y": 5.4,
+          "w": 8.0,
+          "h": 0.4,
+          "font": "caption",
+          "align": "left",
+          "anchor": "top",
+          "max_lines": 1
+        },
+        {
+          "kind": "text",
+          "slot": "page_no",
+          "x": 11.413,
+          "y": 6.98,
+          "w": 1.2,
+          "h": 0.34,
+          "font": "caption",
+          "align": "right",
+          "anchor": "top",
+          "max_lines": 1
+        }
+      ],
+      "origin": "default"
+    },
+    {
+      "role": "end",
+      "boxes": [
+        {
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "w": 13.333,
+          "h": 7.5,
+          "fill": "#0B1020",
+          "slot": "bg"
+        },
+        {
+          "kind": "ellipse",
+          "x": -1.9,
+          "y": 4.4,
+          "w": 4.2,
+          "h": 4.2,
+          "fill": "#132A24"
+        },
+        {
+          "kind": "text",
+          "slot": "title",
+          "x": 2.0,
+          "y": 2.92,
+          "w": 9.3,
+          "h": 1.1,
+          "font": "title",
+          "align": "center",
+          "anchor": "top"
+        },
+        {
+          "kind": "text",
+          "slot": "subtitle",
+          "x": 2.0,
+          "y": 4.25,
+          "w": 9.3,
+          "h": 0.55,
+          "font": "body",
+          "align": "center",
+          "anchor": "top"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 1.5,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 3.0,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 4.5,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 0.0,
+          "y": 6.0,
+          "w": 13.333,
+          "h": 0.008,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 6.12,
+          "y": 2.62,
+          "w": 1.1,
+          "h": 0.085,
+          "fill": "#3DDC97"
+        },
+        {
+          "kind": "rect",
+          "x": 1.667,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 3.333,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 5.0,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 6.666,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 8.333,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 10.0,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        },
+        {
+          "kind": "rect",
+          "x": 11.666,
+          "y": 0.0,
+          "w": 0.008,
+          "h": 7.5,
+          "fill": "#1B2338"
+        }
+      ],
+      "origin": "clone:source_dark.pptx#5",
+      "source_slide": 5,
+      "source_max_size": 48.0,
+      "source_shapes": 16
+    }
+  ],
+  "decor": {
+    "style": "geo",
+    "ops": [
+      "ellipse×2",
+      "colorbar×33",
+      "card×4"
+    ],
+    "geo": {
+      "n_ellipse": 2,
+      "n_line": 0,
+      "n_band": 33,
+      "n_rounded": 4
+    }
+  },
+  "bullet": {
+    "char": "•",
+    "indent_in": 0.28,
+    "space_after_pt": 8.0
+  },
+  "table": {
+    "header_fill": "#151B2E",
+    "header_fg": "#FFFFFF",
+    "border": "#414551",
+    "row_fill": "#11281F",
+    "font_size": null
+  },
+  "footer": {
+    "text": "© {year} {company}",
+    "show_page_number": true,
+    "learned_page_number": false
+  },
+  "margins": {
+    "left": 0.72,
+    "right": 0.72,
+    "top": 0.5,
+    "bottom": 0.5,
+    "title_y": 2.92,
+    "title_h": 1.1,
+    "body_y": 3.92
+  },
+  "source": {
+    "type": "pptx",
+    "file": "/Users/Zhuanz1/Desktop/agent-office/examples/ppt/source_dark.pptx",
+    "slides": 6
+  },
+  "meta": {
+    "roles": [
+      "cover",
+      "content",
+      "content",
+      "content",
+      "data",
+      "end"
+    ],
+    "role_counts": {
+      "content": 3,
+      "cover": 1,
+      "data": 1,
+      "end": 1
+    },
+    "palette_rank": [
+      {
+        "hex": "#0B1020",
+        "weight": 655.09
+      },
+      {
+        "hex": "#FFFFFF",
+        "weight": 272.25
+      },
+      {
+        "hex": "#9AA4B2",
+        "weight": 245.0
+      },
+      {
+        "hex": "#3DDC97",
+        "weight": 72.62
+      },
+      {
+        "hex": "#6B7688",
+        "weight": 71.38
+      },
+      {
+        "hex": "#11281F",
+        "weight": 44.68
+      },
+      {
+        "hex": "#1B2338",
+        "weight": 5.79
+      }
+    ],
+    "learn_notes": [
+      "role=section 缺失，用配色生成默认版式",
+      "role=quote 缺失，用配色生成默认版式"
+    ]
+  },
+  "title": "dark-green",
+  "version": 1,
+  "updated_at": "2026-12-06T13:58:37",
+  "created_at": "2026-12-06T13:58:37"
+}

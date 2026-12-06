@@ -1,0 +1,682 @@
+{
+  "kind": "excel-calculation",
+  "name": "budget",
+  "version": 1,
+  "source": {
+    "file": "/Users/Zhuanz1/Desktop/agent-office/examples/excel/budget.xlsx",
+    "sheet": "预算",
+    "learned_at": "2026-12-06T13:58:37"
+  },
+  "inputs": [
+    {
+      "key": "revenue",
+      "label": "收入（来自销售）",
+      "cell": "B2",
+      "dtype": "currency",
+      "default": 0,
+      "numfmt": "¥#,##0",
+      "required": true
+    },
+    {
+      "key": "budget",
+      "label": "预算",
+      "cell": "B4",
+      "range": "B4:B7",
+      "dtype": "currency",
+      "default": [
+        180000,
+        120000,
+        90000,
+        45000
+      ],
+      "numfmt": "¥#,##0",
+      "required": true,
+      "members": [
+        {
+          "cell": "B4",
+          "key": "budget_1",
+          "index": 1,
+          "default": 180000
+        },
+        {
+          "cell": "B5",
+          "key": "budget_2",
+          "index": 2,
+          "default": 120000
+        },
+        {
+          "cell": "B6",
+          "key": "budget_3",
+          "index": 3,
+          "default": 90000
+        },
+        {
+          "cell": "B7",
+          "key": "budget_4",
+          "index": 4,
+          "default": 45000
+        }
+      ]
+    },
+    {
+      "key": "actual",
+      "label": "实际",
+      "cell": "C4",
+      "dtype": "currency",
+      "default": 0,
+      "numfmt": "¥#,##0",
+      "required": true
+    },
+    {
+      "key": "actual_2",
+      "label": "实际",
+      "cell": "C6",
+      "range": "C6:C7",
+      "dtype": "currency",
+      "default": [
+        0,
+        0
+      ],
+      "numfmt": "¥#,##0",
+      "required": true,
+      "members": [
+        {
+          "cell": "C6",
+          "key": "actual_2_1",
+          "index": 1,
+          "default": 0
+        },
+        {
+          "cell": "C7",
+          "key": "actual_2_2",
+          "index": 2,
+          "default": 0
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "key": "variance",
+      "label": "差异",
+      "cell": "D4",
+      "dtype": "currency",
+      "numfmt": "¥#,##0"
+    },
+    {
+      "key": "burn_rate",
+      "label": "执行率",
+      "cell": "E4",
+      "dtype": "percent",
+      "numfmt": "0.0%"
+    },
+    {
+      "key": "variance_2",
+      "label": "差异",
+      "cell": "D5",
+      "dtype": "currency",
+      "numfmt": "¥#,##0"
+    },
+    {
+      "key": "burn_rate_2",
+      "label": "执行率",
+      "cell": "E5",
+      "dtype": "percent",
+      "numfmt": "0.0%"
+    },
+    {
+      "key": "variance_3",
+      "label": "差异",
+      "cell": "D6",
+      "dtype": "currency",
+      "numfmt": "¥#,##0"
+    },
+    {
+      "key": "burn_rate_3",
+      "label": "执行率",
+      "cell": "E6",
+      "dtype": "percent",
+      "numfmt": "0.0%"
+    },
+    {
+      "key": "variance_4",
+      "label": "差异",
+      "cell": "D7",
+      "dtype": "currency",
+      "numfmt": "¥#,##0"
+    },
+    {
+      "key": "burn_rate_4",
+      "label": "执行率",
+      "cell": "E7",
+      "dtype": "percent",
+      "numfmt": "0.0%"
+    },
+    {
+      "key": "total_budget",
+      "label": "合计",
+      "cell": "B8",
+      "dtype": "currency",
+      "numfmt": "¥#,##0"
+    },
+    {
+      "key": "total_actual",
+      "label": "合计",
+      "cell": "C8",
+      "dtype": "currency",
+      "numfmt": "¥#,##0"
+    },
+    {
+      "key": "total_variance",
+      "label": "合计",
+      "cell": "D8",
+      "dtype": "currency",
+      "numfmt": "¥#,##0"
+    },
+    {
+      "key": "total",
+      "label": "合计",
+      "cell": "E8",
+      "dtype": "percent",
+      "numfmt": "0.0%"
+    }
+  ],
+  "cells": [
+    {
+      "ref": "A1",
+      "role": "header",
+      "value": "部门预算执行表",
+      "style": {
+        "bold": true,
+        "size": 15.0,
+        "color": "#1F3864",
+        "fill": "#E2EFDA",
+        "align": "center",
+        "valign": "center"
+      }
+    },
+    {
+      "ref": "A2",
+      "role": "header",
+      "value": "收入（来自销售）",
+      "style": {
+        "bold": true
+      }
+    },
+    {
+      "ref": "B2",
+      "role": "input",
+      "value": 0,
+      "numfmt": "¥#,##0",
+      "style": {
+        "fill": "#FFF2CC"
+      }
+    },
+    {
+      "ref": "C2",
+      "role": "header",
+      "value": "← 由 sales-commission.total 联动",
+      "style": {
+        "italic": true,
+        "size": 9.0,
+        "color": "#808080"
+      }
+    },
+    {
+      "ref": "A3",
+      "role": "header",
+      "value": "部门",
+      "style": {
+        "bold": true,
+        "color": "#FFFFFF",
+        "fill": "#548235",
+        "align": "center",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "B3",
+      "role": "header",
+      "value": "预算",
+      "style": {
+        "bold": true,
+        "color": "#FFFFFF",
+        "fill": "#548235",
+        "align": "center",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "C3",
+      "role": "header",
+      "value": "实际",
+      "style": {
+        "bold": true,
+        "color": "#FFFFFF",
+        "fill": "#548235",
+        "align": "center",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "D3",
+      "role": "header",
+      "value": "差异",
+      "style": {
+        "bold": true,
+        "color": "#FFFFFF",
+        "fill": "#548235",
+        "align": "center",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "E3",
+      "role": "header",
+      "value": "执行率",
+      "style": {
+        "bold": true,
+        "color": "#FFFFFF",
+        "fill": "#548235",
+        "align": "center",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "A4",
+      "role": "label",
+      "value": "研发",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "B4",
+      "role": "input",
+      "value": 180000,
+      "numfmt": "¥#,##0",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "C4",
+      "role": "input",
+      "value": 0,
+      "numfmt": "¥#,##0",
+      "style": {
+        "fill": "#FFF2CC",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "D4",
+      "role": "output",
+      "formula": "=B4-C4",
+      "output": "variance",
+      "numfmt": "¥#,##0",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "E4",
+      "role": "output",
+      "formula": "=IF(B4=0,0,C4/B4)",
+      "output": "burn_rate",
+      "numfmt": "0.0%",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "A5",
+      "role": "label",
+      "value": "市场",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "B5",
+      "role": "input",
+      "value": 120000,
+      "numfmt": "¥#,##0",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "C5",
+      "role": "formula",
+      "formula": "=ROUND($B$2*0.25,2)",
+      "numfmt": "¥#,##0",
+      "style": {
+        "fill": "#FFF2CC",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "D5",
+      "role": "output",
+      "formula": "=B5-C5",
+      "output": "variance_2",
+      "numfmt": "¥#,##0",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "E5",
+      "role": "output",
+      "formula": "=IF(B5=0,0,C5/B5)",
+      "output": "burn_rate_2",
+      "numfmt": "0.0%",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "A6",
+      "role": "label",
+      "value": "运营",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "B6",
+      "role": "input",
+      "value": 90000,
+      "numfmt": "¥#,##0",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "C6",
+      "role": "input",
+      "value": 0,
+      "numfmt": "¥#,##0",
+      "style": {
+        "fill": "#FFF2CC",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "D6",
+      "role": "output",
+      "formula": "=B6-C6",
+      "output": "variance_3",
+      "numfmt": "¥#,##0",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "E6",
+      "role": "output",
+      "formula": "=IF(B6=0,0,C6/B6)",
+      "output": "burn_rate_3",
+      "numfmt": "0.0%",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "A7",
+      "role": "label",
+      "value": "行政",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "B7",
+      "role": "input",
+      "value": 45000,
+      "numfmt": "¥#,##0",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "C7",
+      "role": "input",
+      "value": 0,
+      "numfmt": "¥#,##0",
+      "style": {
+        "fill": "#FFF2CC",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "D7",
+      "role": "output",
+      "formula": "=B7-C7",
+      "output": "variance_4",
+      "numfmt": "¥#,##0",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "E7",
+      "role": "output",
+      "formula": "=IF(B7=0,0,C7/B7)",
+      "output": "burn_rate_4",
+      "numfmt": "0.0%",
+      "style": {
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "A8",
+      "role": "label",
+      "value": "合计",
+      "style": {
+        "bold": true,
+        "fill": "#E2EFDA",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "B8",
+      "role": "output",
+      "formula": "=SUM(B4:B7)",
+      "output": "total_budget",
+      "numfmt": "¥#,##0",
+      "style": {
+        "bold": true,
+        "fill": "#E2EFDA",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "C8",
+      "role": "output",
+      "formula": "=SUM(C4:C7)",
+      "output": "total_actual",
+      "numfmt": "¥#,##0",
+      "style": {
+        "bold": true,
+        "fill": "#E2EFDA",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "D8",
+      "role": "output",
+      "formula": "=B8-C8",
+      "output": "total_variance",
+      "numfmt": "¥#,##0",
+      "style": {
+        "bold": true,
+        "fill": "#E2EFDA",
+        "border": "thin"
+      }
+    },
+    {
+      "ref": "E8",
+      "role": "output",
+      "formula": "=IF(B8=0,0,C8/B8)",
+      "output": "total",
+      "numfmt": "0.0%",
+      "style": {
+        "bold": true,
+        "fill": "#E2EFDA",
+        "border": "thin"
+      }
+    }
+  ],
+  "formulas": [
+    {
+      "ref": "D4",
+      "formula": "=B4-C4",
+      "deps": [
+        "B4",
+        "C4"
+      ],
+      "output": "variance"
+    },
+    {
+      "ref": "E4",
+      "formula": "=IF(B4=0,0,C4/B4)",
+      "deps": [
+        "B4",
+        "C4"
+      ],
+      "output": "burn_rate"
+    },
+    {
+      "ref": "C5",
+      "formula": "=ROUND($B$2*0.25,2)",
+      "deps": [
+        "B2"
+      ],
+      "output": null
+    },
+    {
+      "ref": "D5",
+      "formula": "=B5-C5",
+      "deps": [
+        "B5",
+        "C5"
+      ],
+      "output": "variance_2"
+    },
+    {
+      "ref": "E5",
+      "formula": "=IF(B5=0,0,C5/B5)",
+      "deps": [
+        "B5",
+        "C5"
+      ],
+      "output": "burn_rate_2"
+    },
+    {
+      "ref": "D6",
+      "formula": "=B6-C6",
+      "deps": [
+        "B6",
+        "C6"
+      ],
+      "output": "variance_3"
+    },
+    {
+      "ref": "E6",
+      "formula": "=IF(B6=0,0,C6/B6)",
+      "deps": [
+        "B6",
+        "C6"
+      ],
+      "output": "burn_rate_3"
+    },
+    {
+      "ref": "D7",
+      "formula": "=B7-C7",
+      "deps": [
+        "B7",
+        "C7"
+      ],
+      "output": "variance_4"
+    },
+    {
+      "ref": "E7",
+      "formula": "=IF(B7=0,0,C7/B7)",
+      "deps": [
+        "B7",
+        "C7"
+      ],
+      "output": "burn_rate_4"
+    },
+    {
+      "ref": "B8",
+      "formula": "=SUM(B4:B7)",
+      "deps": [
+        "B4",
+        "B5",
+        "B6",
+        "B7"
+      ],
+      "output": "total_budget"
+    },
+    {
+      "ref": "C8",
+      "formula": "=SUM(C4:C7)",
+      "deps": [
+        "C4",
+        "C5",
+        "C6",
+        "C7"
+      ],
+      "output": "total_actual"
+    },
+    {
+      "ref": "D8",
+      "formula": "=B8-C8",
+      "deps": [
+        "B8",
+        "C8"
+      ],
+      "output": "total_variance"
+    },
+    {
+      "ref": "E8",
+      "formula": "=IF(B8=0,0,C8/B8)",
+      "deps": [
+        "B8",
+        "C8"
+      ],
+      "output": "total"
+    }
+  ],
+  "layout": {
+    "rows": 8,
+    "cols": 5,
+    "merges": [
+      "A1:E1"
+    ],
+    "col_widths": {
+      "A": 14.0,
+      "B": 16.0,
+      "C": 16.0,
+      "D": 14.0,
+      "E": 12.0
+    },
+    "row_heights": {
+      "1": 28.0
+    },
+    "freeze": "A4",
+    "header_row": 3,
+    "band": {
+      "first_row": 4,
+      "last_row": 7
+    }
+  },
+  "params": {},
+  "names": {},
+  "notes": "预算 模板（自动解析）",
+  "updated_at": "2026-12-06T13:58:37",
+  "created_at": "2026-12-06T13:58:37"
+}

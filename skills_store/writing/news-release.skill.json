@@ -1,0 +1,114 @@
+{
+  "kind": "copy-style",
+  "name": "news-release",
+  "version": 1,
+  "doc_type": "新闻稿",
+  "n_samples": 1,
+  "source": {
+    "files": [
+      "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/news_01.md"
+    ],
+    "learned_at": "2026-12-06T13:58:37"
+  },
+  "samples": [
+    {
+      "file": "/Users/Zhuanz1/Desktop/agent-office/examples/writing/samples/news_01.md",
+      "chars": 459,
+      "n_sentences": 14,
+      "fingerprint": "新闻稿/第一人称/f=0.85/avg=68.3"
+    }
+  ],
+  "structure": {
+    "pattern": "标题→引子→方案→证据→收尾",
+    "sections": [
+      {
+        "role": "hook",
+        "name": "引子",
+        "sentences": 2,
+        "ratio": 0.338,
+        "sample_headings": []
+      },
+      {
+        "role": "solution",
+        "name": "方案",
+        "sentences": 3,
+        "ratio": 0.342,
+        "sample_headings": []
+      },
+      {
+        "role": "proof",
+        "name": "证据",
+        "sentences": 1,
+        "ratio": 0.231,
+        "sample_headings": []
+      },
+      {
+        "role": "close",
+        "name": "收尾",
+        "sentences": 1,
+        "ratio": 0.089,
+        "sample_headings": []
+      }
+    ]
+  },
+  "tone": {
+    "person": "第一人称",
+    "formality": 0.85,
+    "energy": 0.188,
+    "emotional_words": [
+      "长期",
+      "一致",
+      "合规",
+      "反复"
+    ],
+    "banned_words": [],
+    "signature_phrases": [
+      "一代数据协作平台",
+      "一元数据管理相结",
+      "一口径平台同时提",
+      "一家企业数据协作",
+      "一致带来的反复沟",
+      "三个行业的余家企",
+      "三项能力星澜科技",
+      "上述数据由星澜科"
+    ]
+  },
+  "sentence": {
+    "avg_units": 68.3,
+    "p90_units": 123,
+    "question_rate": 0.0,
+    "exclaim_rate": 0.0,
+    "first_word_openers": [
+      "星澜",
+      "本报",
+      "该平",
+      "据介",
+      "平台",
+      "「我"
+    ]
+  },
+  "lexicon": {
+    "openers": [
+      "星澜"
+    ],
+    "transitions": [],
+    "emphasis": [
+      "往往"
+    ],
+    "closers": [],
+    "cta": []
+  },
+  "format": {
+    "heading_style": "none",
+    "list_style": "none",
+    "emoji": "none",
+    "para_max_sentences": 3,
+    "use_bold_lead": false
+  },
+  "few_shot": [
+    "本报讯（记者 林一）12 月 3 日，星澜科技在北京发布新一代数据协作平台「澜图 3.0」。该平台面向中大型企业，支持跨区域数据实时协同与权限分级管理，即日起对外开放试用。",
+    "星澜科技首席产品官陈默表示，企业在数据协作上的主要成本，往往不在技术，而在口径不一致带来的反复沟通。「我们希望把口径这件事，变成系统里可以被管理、被审计的对象。」"
+  ],
+  "updated_at": "2026-12-06T13:58:37",
+  "created_at": "2026-12-06T13:58:37"
+}

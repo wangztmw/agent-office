@@ -353,10 +353,17 @@ SKILL_KINDS = ("excel", "ppt", "writing")
 
 
 class SkillStore:
-    """Tiny file-backed registry: skills_store/<kind>/<slug>.skill.json"""
+    """Tiny file-backed registry: skills_store/<kind>/<slug>.skill.json
+
+    根目录可用 OFFICE_STORE 环境变量覆盖 —— 测试用它隔离，不污染真实技能库。
+    """
 
     def __init__(self, root=None):
-        self.root = Path(root) if root else ROOT / "skills_store"
+        import os
+        if root:
+            self.root = Path(root)
+        else:
+            self.root = Path(os.environ.get("OFFICE_STORE") or (ROOT / "skills_store"))
 
     def path_for(self, kind: str, name: str) -> Path:
         return self.root / kind / f"{slug(name)}.skill.json"
